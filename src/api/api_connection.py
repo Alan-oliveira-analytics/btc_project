@@ -11,7 +11,6 @@ class crypto_api_connection:
 
     def get_dados(self, endpoint: str, params: dict = None):
         url = f"{self.base_url}/{endpoint}"
-        params = {"vs_currencies": "usd"}
         response = requests.get(url, headers=self.headers, params=params)
         
         if response.status_code == 200: # esse 200 é o "ok"
