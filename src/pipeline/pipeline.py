@@ -39,7 +39,7 @@ from src.api.api_connection import crypto_api_connection
 
 api = crypto_api_connection(base_url="https://api.coingecko.com/api/v3/")
 
-dados = api.get_dados(endpoint="coins/bitcoin/market_chart/range", params={'id': 'bitcoin', 'vs_currency': 'usd', 'from': 1735730226, 'to': 1754651826, 'precision': '2'})
+dados = api.get_dados(endpoint="coins/bitcoin/market_chart/range", params={'id': 'bitcoin', 'vs_currency': 'usd', 'from': 1723334400, 'to': 1754651826, 'precision': '2'})
 
 
 data = pd.DataFrame(dados['prices'], columns=['timestamp', 'price'])
